@@ -1,0 +1,140 @@
+.payment-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.payment-container h2 {
+    color: #2e7d32;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #eee;
+}
+
+.order-summary {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.order-summary h3 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+}
+
+#order-items {
+    margin: 1rem 0;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.order-item:last-child {
+    border-bottom: none;
+}
+
+.total {
+    background: #2e7d32;
+    color: white;
+    padding: 1rem;
+    border-radius: 5px;
+    text-align: right;
+    margin-top: 1rem;
+}
+
+.payment-methods {
+    margin: 2rem 0;
+}
+
+.payment-methods h3 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+}
+
+.method {
+    background: white;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.method:hover {
+    border-color: #2e7d32;
+    transform: translateX(5px);
+}
+
+.method img {
+    width: 50px;
+    height: 50px;
+    margin-right: 1rem;
+}
+
+.method div {
+    flex: 1;
+}
+
+.method h4 {
+    color: #333;
+    margin-bottom: 0.3rem;
+}
+
+.method p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.method i {
+    font-size: 1.5rem;
+    color: #2e7d32;
+}
+
+.payment-form {
+    background: #f5f5f5;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+#payment-details {
+    margin: 1.5rem 0;
+}
+
+.payment-input {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0.8rem 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.payment-input:focus {
+    outline: none;
+    border-color: #2e7d32;
+}
+
+.payment-form button {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Selected method style */
+.method.selected {
+    border-color: #2e7d32;
+    background-color: #e8f5e9;
+}

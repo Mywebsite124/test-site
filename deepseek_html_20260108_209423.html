@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পেমেন্ট - জোড়ে তোমার কাচা ঠেকা</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="payment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h1>জোড়ে তোমার কাচা ঠেকা</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i> হোম</a></li>
+            <li><a href="menu.html"><i class="fas fa-utensils"></i> পণ্য</a></li>
+            <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> কার্ট</a></li>
+        </ul>
+    </nav>
+
+    <div class="payment-container">
+        <h2><i class="fas fa-credit-card"></i> পেমেন্ট পদ্ধতি</h2>
+        
+        <!-- Order Summary -->
+        <div class="order-summary">
+            <h3>আপনার অর্ডার সমূহ:</h3>
+            <div id="order-items">
+                <!-- Cart items will be loaded here -->
+            </div>
+            <div class="total">
+                <h4>মোট পরিমাণ: <span id="total-amount">₹0</span></h4>
+            </div>
+        </div>
+
+        <!-- Payment Methods -->
+        <div class="payment-methods">
+            <h3>পেমেন্ট পদ্ধতি নির্বাচন করুন:</h3>
+            
+            <div class="method" onclick="selectPayment('bkash')">
+                <img src="images/bkash.png" alt="bKash">
+                <div>
+                    <h4>bKash</h4>
+                    <p>দ্রুত ও নিরাপদ পেমেন্ট</p>
+                </div>
+                <i class="fas fa-mobile-alt"></i>
+            </div>
+            
+            <div class="method" onclick="selectPayment('nagad')">
+                <img src="images/nagad.png" alt="Nagad">
+                <div>
+                    <h4>Nagad</h4>
+                    <p>সুবিধাজনক পেমেন্ট</p>
+                </div>
+                <i class="fas fa-wallet"></i>
+            </div>
+            
+            <div class="method" onclick="selectPayment('rocket')">
+                <img src="images/rocket.png" alt="Rocket">
+                <div>
+                    <h4>Rocket</h4>
+                    <p>DBBL মোবাইল ব্যাংকিং</p>
+                </div>
+                <i class="fas fa-bolt"></i>
+            </div>
+            
+            <div class="method" onclick="selectPayment('cod')">
+                <img src="images/cod.png" alt="Cash on Delivery">
+                <div>
+                    <h4>ক্যাশ অন ডেলিভারি</h4>
+                    <p>বিতরণের সময় পেমেন্ট</p>
+                </div>
+                <i class="fas fa-money-bill-wave"></i>
+            </div>
+        </div>
+
+        <!-- Payment Form -->
+        <div class="payment-form" id="payment-form">
+            <h3 id="method-title">পেমেন্ট তথ্য</h3>
+            <div id="payment-details">
+                <!-- Payment details will be loaded here -->
+            </div>
+            <button class="btn" onclick="processPayment()">পেমেন্ট কনফার্ম করুন</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 জোড়ে তোমার কাচা ঠেকা | সর্বস্বত্ব সংরক্ষিত</p>
+    </footer>
+    
+    <script src="script.js"></script>
+    <script src="payment.js"></script>
+</body>
+</html>
